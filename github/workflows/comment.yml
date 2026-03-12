@@ -1,0 +1,13 @@
+name: Comment Workflow
+
+on: [push]
+
+jobs:
+  comment:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Example step
+        run: echo "Hello"
+
+    env:
+      GH_TOKEN: "dummy_token"
